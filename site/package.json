@@ -10,11 +10,11 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.42.7",
-    "@atproto/oauth-client-browser": "0.5.10",
-    "astro": "7.4.2",
-    "astro-mermaid": "2.2.0",
-    "mermaid": "12.2.0",
-    "starlight-links-validator": "0.27.0"
+    "@astrojs/starlight": "0.43.2",
+    "@atproto/oauth-client-browser": "0.5.20",
+    "astro": "7.4.13",
+    "astro-mermaid": "2.2.1",
+    "mermaid": "12.4.0",
+    "starlight-links-validator": "0.27.1"
   }
 }
